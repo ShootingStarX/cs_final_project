@@ -1,33 +1,3 @@
-# config.py — all settings in one place, change anything from here
-
-# Your bot token from BotFather — paste it here
-BOT_TOKEN = '7637722779:AAEf2lV1y-8Mi-yEw2pyAxZ1ClwTTLDNNBg'
-
-# Your personal Telegram chat ID — get it from @userinfobot
-ADMIN_CHAT_ID = "5800103260"
-
-# Database file name
-DB_NAME = "narx_bot.db"
-
-# How much of the order total customer pays upfront (30%)
-DEPOSIT_PERCENT = 0.30
-
-# Flat booking fee in soum charged per reservation
-BOOKING_FEE = 2000
-
-# Commission taken from non-partner cafes per completed order (7%)
-COMMISSION_RATE = 0.07
-
-# Minutes restaurant has to confirm an order before auto-cancel
-CONFIRMATION_TIMEOUT_MINS = 1
-
-# Minutes before booked arrival time to mark table as reserved
-TABLE_HOLD_BUFFER_MINS = 15
-
-# Max distance in km to show cafes to user
-MAX_DISTANCE_KM = 50
-
-
 """
 config.py — Narx Bot Central Configuration
 All settings live here. Never hardcode these values elsewhere.
@@ -40,10 +10,10 @@ load_dotenv()
 
 # ─── Telegram ────────────────────────────────────────────────────────────────
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", '7637722779:AAEf2lV1y-8Mi-yEw2pyAxZ1ClwTTLDNNBg')
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # Your personal Telegram user ID — receives admin commands
-ADMIN_ID = int(os.getenv("ADMIN_ID", "5800103260"))
+ADMIN_ID = int(os.getenv("ADMIN_ID"))
 
 # ─── Database ────────────────────────────────────────────────────────────────
 
